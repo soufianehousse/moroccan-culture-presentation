@@ -1,0 +1,89 @@
+/* الخاتمة والتعديلات الأخيرة - Finale and final touches */
+
+/* Each chapter holds one full screen */
+html{scroll-snap-type:y proximity}
+[data-slide]{scroll-snap-align:start;scroll-snap-stop:always}
+section[data-slide]{min-height:100svh;display:flex;align-items:center;padding:92px 0 36px}
+section[data-slide]>.wrap{width:100%}
+h2.title{font-size:clamp(2.1rem,4.6vw,3.5rem);margin:10px 0 12px}
+.lead{font-size:1.04rem;line-height:1.75}
+.pillars{margin-top:34px;gap:clamp(22px,3vw,40px)}
+.pillar{padding-top:16px}
+.pillar h3{font-size:1.42rem;margin:6px 0 5px}
+.stats{margin-top:32px}
+.stat b{font-size:clamp(2.1rem,4.2vw,3.2rem)}
+.nfstage{margin-top:24px}
+.billboard{aspect-ratio:16/6.6;max-height:48svh}
+.bb-content h3{font-size:clamp(2rem,4.6vw,3.4rem)}
+.nfrowhead{margin:20px 4px 2px}
+.nfcard{flex-basis:clamp(210px,25vw,285px)}
+.citypills{margin-top:24px}
+.citystage{margin-top:28px;gap:clamp(26px,4vw,48px)}
+.cityname{font-size:clamp(2.2rem,4.4vw,3.4rem);margin:6px 0 10px}
+.citypoints{margin:16px 0 20px;gap:8px}
+.finale-door{width:min(760px,100%)}
+.finale-door-frame{aspect-ratio:16/8.6;max-height:62svh}
+.finale-door-title{font-size:clamp(2.3rem,5.4vw,4rem)}
+@media(max-width:820px){section[data-slide]{padding:84px 0 30px}}
+
+/* grandFinale full-screen fix: no black band, popping gold title */
+#grandFinale{height:100svh!important;min-height:100svh!important;padding:0!important;background:#2a1503!important}
+#grandFinale .finale-door-frame{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;max-height:none!important;aspect-ratio:auto!important}
+#grandFinale .finale-door-frame>img{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;object-fit:cover!important;object-position:center 62%!important}
+#grandFinale .finale-door-title{background:linear-gradient(100deg,#fff3cf,#ffd76a 35%,#ff9d2e 70%,#ffe9a8)!important;-webkit-background-clip:text!important;background-clip:text!important;color:transparent!important;filter:drop-shadow(0 4px 18px rgba(80,30,0,.75)) drop-shadow(0 0 34px rgba(255,170,40,.45))}
+#grandFinale .finale-door-meta{color:#ffe9a8!important;background:rgba(60,28,0,.42);padding:6px 20px;border:1px solid rgba(255,215,106,.65);border-radius:999px;text-shadow:0 2px 10px rgba(0,0,0,.8)}
+#grandFinale .finale-door-play span{color:#ffe9a8!important;text-shadow:0 3px 14px rgba(60,24,0,.95),0 0 24px rgba(255,180,60,.6)}
+
+/* arch door of light play button (chosen design) */
+#grandFinale .finale-door-play{width:170px;height:270px}
+#grandFinale .finale-door-play::before{top:0;width:150px;height:210px;background:linear-gradient(160deg,#ffe9a8,#d9a94a 45%,#8a5f16);clip-path:none;border-radius:999px 999px 16px 16px;filter:drop-shadow(0 0 30px rgba(255,190,70,.85)) drop-shadow(0 18px 30px rgba(0,0,0,.45))}
+#grandFinale .finale-door-play::after{top:10px;width:130px;height:190px;background:radial-gradient(circle at 50% 62%,#fff6d8,#ffd76a 38%,#ff9d2e 72%,#b35c08);clip-path:none;border-radius:999px 999px 12px 12px;box-shadow:inset 0 0 40px rgba(255,255,255,.65)}
+#grandFinale .finale-door-play svg{margin-top:82px;background:rgba(60,28,0,.82)}
+#grandFinale .finale-door-play span{margin-top:86px}
+#grandFinale.star-enter .finale-door-play::before{transform:translateX(-50%) scale(2.4)}
+@media(max-width:700px){#grandFinale .finale-door-play{width:140px;height:232px}#grandFinale .finale-door-play::before{width:124px;height:176px}#grandFinale .finale-door-play::after{width:106px;height:158px}#grandFinale .finale-door-play svg{margin-top:66px}#grandFinale .finale-door-play span{margin-top:70px}}
+
+/* EXACT chosen preview: the preview image itself is the section */
+#grandFinale .finale-door-frame>img{object-position:center center!important}
+#grandFinale .finale-head,#grandFinale .finale-door-title,#grandFinale .finale-door-meta,#grandFinale .finale-door-play span{display:none!important}
+#grandFinale .finale-door-play{width:220px;height:300px;margin:auto auto 4vh;background:none!important}
+#grandFinale .finale-door-play::before,#grandFinale .finale-door-play::after{display:none!important}
+#grandFinale .finale-door-play svg{opacity:0;margin-top:110px}
+#grandFinale.star-enter .finale-door-frame>img{transform:scale(1.18);transition:transform 1.2s ease}
+
+/* LIVE title + arch door button in code (works on clean background) */
+#grandFinale .finale-head{display:flex!important}
+#grandFinale .finale-door-title{display:block!important;font-family:"Amiri","Traditional Arabic",serif!important;font-weight:700!important;font-size:clamp(3.2rem,7vw,6.6rem)!important;line-height:1.25!important;background:linear-gradient(100deg,#fff3cf,#ffd76a 35%,#ff9d2e 70%,#ffe9a8)!important;-webkit-background-clip:text!important;background-clip:text!important;color:transparent!important;filter:drop-shadow(0 4px 18px rgba(80,30,0,.8)) drop-shadow(0 0 34px rgba(255,170,40,.5))}
+#grandFinale .finale-door-meta{display:inline-block!important}
+#grandFinale .finale-door-play{width:190px!important;height:300px!important;margin:auto auto 2vh!important}
+#grandFinale .finale-door-play::before{display:block!important;content:""!important;position:absolute!important;top:0!important;left:50%!important;width:164px!important;height:224px!important;transform:translateX(-50%)!important;background:linear-gradient(160deg,#ffe9a8,#d9a94a 45%,#8a5f16)!important;clip-path:none!important;border-radius:999px 999px 16px 16px!important;filter:drop-shadow(0 0 32px rgba(255,190,70,.9)) drop-shadow(0 18px 30px rgba(0,0,0,.5))!important}
+#grandFinale .finale-door-play::after{display:block!important;content:""!important;position:absolute!important;top:11px!important;left:50%!important;width:142px!important;height:202px!important;transform:translateX(-50%)!important;background:radial-gradient(circle at 50% 62%,#fff6d8,#ffd76a 38%,#ff9d2e 72%,#b35c08)!important;clip-path:none!important;border-radius:999px 999px 12px 12px!important;box-shadow:inset 0 0 44px rgba(255,255,255,.7),inset 0 0 0 3px rgba(138,95,22,.55)!important}
+#grandFinale .finale-door-play svg{opacity:1!important;position:relative!important;z-index:3!important;margin-top:92px!important;width:30px!important;height:30px!important;padding:20px!important;background:rgba(60,28,0,.85)!important;border:2px solid #ffe9a8!important;border-radius:50%!important;fill:#fff3cf!important;box-shadow:0 0 26px rgba(255,200,90,.9)!important}
+#grandFinale .finale-door-play span{display:block!important;position:relative!important;z-index:3!important;margin-top:82px!important;font-family:"Amiri",serif!important;font-size:2rem!important;font-weight:700!important;color:#ffe9a8!important;text-shadow:0 3px 14px rgba(60,24,0,.95),0 0 24px rgba(255,180,60,.7)!important}
+#grandFinale.star-enter .finale-door-play::before{transform:translateX(-50%) scale(2.4)!important}
+@media(max-width:700px){#grandFinale .finale-door-title{font-size:2.6rem!important}#grandFinale .finale-door-play{width:150px!important;height:252px!important}#grandFinale .finale-door-play::before{width:134px!important;height:188px!important}#grandFinale .finale-door-play::after{width:114px!important;height:168px!important}#grandFinale .finale-door-play svg{margin-top:74px!important}#grandFinale .finale-door-play span{margin-top:66px!important;font-size:1.6rem!important}}
+
+#grandFinale .finale-door-play svg{box-sizing:content-box!important;transform:none!important}
+#grandFinale .finale-door-play svg path{fill:#fff3cf!important}
+
+/* FINAL EXACT: preview image itself, invisible door press area */
+#grandFinale .finale-head,#grandFinale .finale-door-title,#grandFinale .finale-door-meta,#grandFinale .finale-door-play span{display:none!important}
+#grandFinale .finale-door-play{width:240px!important;height:320px!important;margin:auto auto 3vh!important;background:none!important}
+#grandFinale .finale-door-play::before,#grandFinale .finale-door-play::after{display:none!important}
+#grandFinale .finale-door-play svg{opacity:0!important}
+#grandFinale .finale-door-frame>img{object-position:center center!important}
+
+
+section.finale{padding:0!important;height:100svh;min-height:100svh;overflow:hidden;position:relative;background:url("../assets/finale-bg-ar.jpg") center/cover no-repeat}
+html[lang="fr"] section.finale{background-image:url("../assets/finale-bg-fr.jpg")}
+section.finale>*{visibility:hidden}
+.finale-hot{position:absolute;bottom:1.5%;height:6%;z-index:9;visibility:visible!important;display:block}
+#finaleFilmHot{left:33%;width:17%}
+#finaleTopHot{left:51%;width:17%}
+
+
+#craftStage{width:min(1500px,96vw);margin-inline:auto;aspect-ratio:16/9;max-height:84svh}
+@media(max-width:700px){#craftStage{width:96vw;aspect-ratio:16/11;max-height:78svh}#craftStage.started{aspect-ratio:16/9}}
+
+.strip span{color:transparent;-webkit-text-stroke:1.5px rgba(247,240,220,.85)}
+.strip{background:var(--emerald2,#052a20);border-block:1px solid rgba(201,162,39,.45)}
